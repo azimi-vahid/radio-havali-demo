@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fcf9f2">
+<title>رادیو حوالی | از کجا شروع کنم؟</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preload" as="image" href="havali.png">
+<link rel="preload" href="vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Vazirmatn;font-weight:100 900;font-style:normal;font-display:swap;src:url(vazirmatn.woff2) format('woff2')}
+:root{--ink:#082e26;--muted:#596960;--green:#005445;--orange:#ff662c;--paper:#fcf9f2;--line:#e4e3d9;--sage:#e3e8d7;--nav:clamp(67px,15.2vw,77px);--safe:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:#e8e9df;color:var(--ink);font:16px/1.6 Vazirmatn,Tahoma,sans-serif}
+body{margin:0;min-height:100vh;min-height:100svh;background:radial-gradient(ellipse at 32% 10%,#fcf8ed 0,transparent 58%),radial-gradient(ellipse at 94% 85%,#d1dfd4,transparent 60%);background-attachment:fixed}
+button,input{color:inherit;font:inherit;appearance:none;-webkit-appearance:none;background:none;border:0;margin:0;padding:0}
+button,a,input[type=range],label{cursor:pointer;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1.55;border-radius:12px;transition:opacity .15s,background .2s,transform .15s}
+button:active{transform:scale(.97)}
+button:focus-visible,input:focus-visible,.option:has(input:focus-visible){outline:3px solid #fc803e;outline-offset:3px}
+svg{display:block;width:24px;height:24px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,p{margin:0}b,strong{font-weight:850} [hidden]{display:none!important}
+#app{background:var(--paper);width:min(100%,520px);margin:auto;min-height:100vh;min-height:100svh;position:relative;container-type:inline-size;isolation:isolate;box-shadow:0 12px 70px #143b3120}
+.inner{padding:0 2.65cqw calc(var(--nav) + var(--safe) + 15px);padding-top:max(4px,env(safe-area-inset-top,0px))}
+.head{display:flex;align-items:center;justify-content:space-between;min-height:max(52px,11.8cqw);padding:0 .7cqw;gap:6px}
+.brand,.head-actions,.bars,.meta,.line,.row,.foot,.subhead{display:flex;align-items:center}
+.brand{font-size:clamp(20px,4.9cqw,26px);font-weight:950;letter-spacing:-.9px;gap:2.1cqw}
+.bars{gap:.65cqw;direction:ltr}
+.bars i{width:1.28cqw;border-radius:10px;height:3.1cqw;background:var(--ink)}
+.bars i:nth-child(2){height:5.7cqw}.bars i:nth-child(3){height:7.3cqw;background:var(--orange)}.bars i:nth-child(4){height:5.1cqw}
+.head-actions{gap:.4cqw;margin-left:-1.6cqw}
+.iconBtn{width:44px;height:44px;border-radius:50%;flex:none}
+.iconBtn svg{width:clamp(22px,5.1cqw,27px);height:auto;stroke-width:2.15}
+.is-on{color:var(--green)}.is-on svg{fill:currentColor}
+.is-on[data-action=like]{color:#ce4e32}
+h1{font-size:clamp(26px,6.6cqw,35px);line-height:1.42;letter-spacing:-1.2px;font-weight:950;margin:2.2cqw .8cqw 3.2cqw}
+h2{font-size:clamp(16px,4.45cqw,24px);line-height:1.55;font-weight:900;letter-spacing:-.55px}
+.star{width:4cqw;height:4cqw;color:var(--orange);fill:currentColor;stroke-width:1}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:4cqw;aspect-ratio:896/512;background:#093127;color:var(--paper);container-type:inline-size}
+.art{display:block;position:relative;overflow:hidden;isolation:isolate;flex-shrink:0;background-color:#eee3c5}
+.art:before,.scene-train:before{content:'';position:absolute;display:block;background-image:url("havali.png");background-repeat:no-repeat;background-size:100% 100%;width:710%;height:1262%;left:-576%;top:var(--y);pointer-events:none}
+.art-0{--y:-681.3%}.art-1{--y:-807.4%}.art-2{--y:-934.3%}
+.scene{position:absolute;inset:0;z-index:-3;overflow:hidden}
+.scene-train:before{width:105.02%;left:-2.46%;height:326.56%;top:-49.42%}
+.scene .art{position:absolute;inset:-33% -6% -43%;filter:blur(14px) saturate(1.25) brightness(.66)}
+.hero>.art{position:absolute;top:8%;left:5%;width:35%;aspect-ratio:1.065;border-radius:3cqw;box-shadow:0 10px 24px #010f1938}
+.hero>.art~.titlebox{bottom:30%;right:4.5%}
+.hero>.art~.titlebox strong{font-size:5.7cqw}
+.hero>.art~.badge{right:4.5%;top:10%}
+.scene1:after,.scene2:after{mask-image:none!important;-webkit-mask-image:none!important}
+.scene:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,#062d24 0%,#062d24 19%,transparent 42%),linear-gradient(to left,#062d24 0%,#062d24 43%,transparent 60%);mask-image:linear-gradient(to top,black 0%,black 45%,transparent 66%);-webkit-mask-image:linear-gradient(to top,black 0%,black 45%,transparent 66%)}
+.scene-train:after{background:linear-gradient(to top,#072d24 0%,#072d24 17%,transparent 27%),linear-gradient(to left,#062e24 0%,#062e24 45%,transparent 56%);mask-image:linear-gradient(to top,black 0%,black 44%,transparent 59%);-webkit-mask-image:linear-gradient(to top,black 0%,black 44%,transparent 59%)}
+.scene-train .disk{position:absolute;bottom:2.6%;left:2%;width:11.8%;aspect-ratio:1;border-radius:50%;background:#092e25}
+.scene1:after{background:linear-gradient(to top,#0a1e2d 0%,#0a1e2de6 20%,transparent 93%)}
+.scene2:after{background:linear-gradient(to top,#042e29 0%,#042e29d9 20%,transparent 90%)}
+.badge{position:absolute;top:5.35%;right:2.42%;height:12.3%;min-width:31.3%;padding:0 1.8cqw;display:flex;align-items:center;justify-content:center;gap:1cqw;background:#fff2db;color:#112e25;font-size:3.06cqw;font-weight:900;border-radius:100px;white-space:nowrap;line-height:1}
+.badge svg{fill:var(--orange);stroke:var(--orange);width:3.3cqw;height:3.3cqw}
+.titlebox{display:grid;position:absolute;right:3.25%;bottom:21.3%;text-align:right;color:#fff9eb;gap:.45cqw}
+.titlebox strong{font-weight:950;letter-spacing:-.13cqw;font-size:6.28cqw;line-height:1.44}
+.meta{gap:1.7cqw;line-height:1.55;font-size:3.22cqw;font-weight:590}
+.meta i{height:.82cqw;width:.82cqw;border-radius:50%;background:currentColor}
+.transport{position:absolute;bottom:3.8%;left:2.64%;right:3.1%;display:flex;align-items:center;gap:2.65cqw;direction:ltr}
+.play{background:var(--orange);color:white;flex:none;width:10.8cqw;height:10.8cqw;border-radius:50%;box-shadow:0 0 0 1.6px #ff672b}
+.play svg{width:47%;height:47%;fill:currentColor;stroke-width:1.15}
+.play svg.tri{transform:translateX(5%)}
+.scrub{position:relative;display:grid;align-items:center;flex:1;align-self:stretch}
+.wave{display:flex;justify-content:space-between;height:5.4cqw;align-items:center}
+.wave i{background:#fff5e0;width:1.02%;border-radius:8px;min-height:3px}
+.wave i.past{background:var(--orange)}
+.scrub input{position:absolute;inset:0;margin:auto;width:100%;height:100%;opacity:0;direction:ltr;touch-action:pan-y}
+.scrub:focus-within{outline:2px solid #ffbb75;border-radius:8px}
+.stamp{position:absolute;bottom:100%;left:3%;background:#0b241fee;color:#fff;border-radius:9px;font-size:12px;padding:3px 9px;pointer-events:none}
+.poll{margin-top:4.15cqw}.poll h2{display:flex;align-items:center;gap:1.65cqw;margin:0 .75cqw 2.3cqw}
+.poll h2 .star{flex:none}
+.option,.row{position:relative;display:flex;align-items:center;gap:2.75cqw;padding:1.98cqw 1.95cqw;border-radius:2.45cqw;text-align:right;width:100%}
+.option{transition:background .22s}
+.option+.option:before,.row+.row:before{content:'';position:absolute;left:1.8cqw;right:1.8cqw;top:0;height:1px;background:var(--line)}
+.option.active{background:var(--sage)}
+.option.active:before,.option.active+.option:before{display:none}
+.option .art,.row .art{width:15.05cqw;aspect-ratio:1.065;border-radius:2cqw}
+.copy{display:grid;text-align:right;min-width:0;flex:1;gap:.8cqw}
+.copy b{font-size:clamp(16px,4.48cqw,24px);line-height:1.45;letter-spacing:-.65px;font-weight:920}
+.copy .meta{font-weight:620;font-size:clamp(12px,3.3cqw,17px);color:var(--muted)}
+.option input{width:4.7cqw;height:4.7cqw;border-radius:50%;border:2px solid var(--ink);flex:none;margin-inline-end:1.4cqw}
+.option input:checked{border-color:var(--green);background:radial-gradient(circle,var(--green) 0%,var(--green) 46%,transparent 51%)}
+.cta{width:100%;height:max(46px,10.5cqw);color:white;background:var(--green);font-size:clamp(16px,4.1cqw,22px);font-weight:850;gap:2.8cqw;border-radius:2.65cqw;margin-top:3.6cqw}
+.cta svg{width:5.2cqw;height:5.2cqw;stroke-width:2.4}
+.result{font-size:clamp(15px,4.2cqw,22px);font-weight:850;margin-inline-end:.8cqw}
+.meter{height:5px;border-radius:5px;background:#082e2616;overflow:hidden;margin-top:2px}
+.meter div{height:100%;background:var(--green);border-radius:inherit;transform-origin:right;animation:stretch .4s ease-out}
+@keyframes stretch{from{transform:scaleX(0)}}
+.disclaimer{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:12px;color:var(--muted);margin:7px 3px 0}
+.disclaimer b{color:var(--green)}
+.poll.tall .cta{margin-top:8px}
+.mini{display:flex;align-items:center;justify-content:space-between;gap:5px;background:var(--green);color:white;padding:7px 10px;border-radius:15px;margin:0 10px 8px;box-shadow:0 5px 15px #062d2414}
+.mini .art{height:42px;width:42px;border-radius:8px}
+.mini .jump{justify-content:flex-start;flex:1;font-size:14px;font-weight:800;overflow:hidden}
+.mini .play{width:36px;height:36px;margin-left:4px}
+.dock{position:fixed;inset:auto 0 0;margin:auto;width:min(100%,520px);z-index:6;padding-bottom:var(--safe);background:var(--paper)}
+.foot{border-top:1px solid #d6d7cd;height:var(--nav);align-items:stretch}
+.foot button{flex-direction:column;flex:1;font-size:clamp(12px,3.05cqw,16px);font-weight:750;gap:3px;position:relative;border-radius:0}
+.foot button svg{width:clamp(22px,5.6cqw,29px);height:auto;stroke-width:2.1}
+.foot button.here{color:var(--green);font-weight:900}
+.foot button.here:after{content:'';position:absolute;height:4px;background:var(--orange);border-radius:4px;bottom:2px;left:32%;right:32%}
+.foot .here svg{fill:currentColor}
+.foot .here[data-to=episodes] svg{fill:none;stroke-width:2.8}
+.page{animation:appear .24s ease}
+@keyframes appear{from{opacity:.6;transform:translateY(4px)}}
+.subhead{justify-content:space-between;margin:9px .5cqw 14px;min-height:44px}
+.subhead h1{font-size:clamp(22px,6cqw,31px);margin:0}
+.subhead .iconBtn{margin-left:-7px}
+.tools,.field,.stack,.line{display:flex;align-items:center}
+.tools{gap:4px}.tools .iconBtn{width:39px}
+.field{background:#f1efe6;border-radius:14px;padding:3px 14px;gap:12px;margin:6px 0 16px}
+.field input{min-width:0;flex:1;outline:none;font-size:16px;height:46px;cursor:text}
+.field:focus-within{box-shadow:0 0 0 2px var(--green)}
+.field .iconBtn{margin-left:-11px}
+.row{gap:0;padding:2.65cqw 1cqw}
+.row .copy b{font-size:clamp(15px,4cqw,21px)}
+.row .open{flex:1;justify-content:flex-start;gap:2.3cqw;text-align:right}
+.row .art:after{content:'';position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(transparent,#051a1977)}
+.row .art svg{position:absolute;z-index:1;left:8%;bottom:8%;width:30%;height:30%;color:white;fill:currentColor}
+.detail{margin:14px 1.2cqw}.detail .line{justify-content:space-between;gap:5px}
+.detail p,.subtext{font-size:15px;color:var(--muted);line-height:2;font-weight:470}
+.detail p{margin:8px 0 14px}
+.tag{color:var(--green);font-size:13px;font-weight:750;display:flex;align-items:center;gap:7px}
+.tag svg{width:18px}
+.empty{text-align:center;padding:12cqw 4cqw;display:grid;justify-items:center;gap:9px}
+.empty>svg{width:40px;height:40px;color:var(--green);margin-bottom:10px;stroke-width:1.55}
+.smallbtn{font-size:14px;color:var(--green);font-weight:800;background:var(--sage);padding:10px 19px;margin-top:8px}
+.person{padding:18px 12px 24px;text-align:center;display:grid;justify-items:center;gap:7px}
+.avatar{display:grid;place-items:center;background:var(--sage);width:74px;height:74px;border-radius:50%;margin-bottom:4px}
+.avatar svg{width:35px;height:35px}
+.lineBtn{justify-content:flex-start;border-radius:0;padding:13px 4px;gap:13px;width:100%;font-weight:700;font-size:16px;border-bottom:1px solid var(--line)}
+.lineBtn span{flex:1;text-align:right}
+.lineBtn small{font-weight:600;color:var(--muted)}
+.lineBtn svg:last-child{width:18px}.about{margin:26px 4px 10px;font-size:13px;color:var(--muted);line-height:1.95}
+.note{position:fixed;z-index:9;bottom:calc(var(--nav) + var(--safe) + 10px);inset-inline:0;margin:auto;max-width:90%;width:max-content;padding:9px 18px;font-size:14px;line-height:1.7;border-radius:40px;box-shadow:0 4px 18px #062d2414;background:var(--ink);color:var(--paper);pointer-events:none;transition:opacity .2s,transform .2s;opacity:0;transform:translateY(8px)}
+.note.up{opacity:1;transform:none}
+.withmini .inner{padding-bottom:calc(var(--nav) + var(--safe) + 88px)}
+.withmini .note{bottom:calc(var(--nav) + var(--safe) + 76px)}
+@media(hover:hover){.iconBtn:hover,.open:hover,.lineBtn:hover,.option:not(.active):hover{background:#194f4110}.cta:hover{background:#076453}.play:hover{transform:scale(1.05)}.foot button:hover{color:#09715d}}
+@media(min-width:535px){#app,.dock{width:clamp(390px,52.8vh,510px)}#app{background:var(--paper)}.head{padding-top:5px}.inner{padding-bottom:calc(var(--nav) + var(--safe) + 22px)}}
+@media(min-height:780px) and (max-width:534px){.head{min-height:clamp(54px,7.5svh,78px)}.option{padding-block:clamp(2.2cqw,1.42svh,3.8cqw)}h1{margin-top:3.1cqw;margin-bottom:4cqw}.poll{margin-top:5.25cqw}.poll h2{margin-bottom:3.2cqw}.cta{margin-top:4.15cqw;height:max(48px,11.3cqw)}}
+@media(max-height:745px){:root{--nav:60px}.head{min-height:45px}h1{margin:1cqw .8cqw 2cqw}.poll{margin-top:3cqw}.poll h2{margin-bottom:1.65cqw}.option{padding-block:1.7cqw}.cta{margin-top:2.7cqw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+@media(min-height:780px) and (max-width:534px){.hero{margin-top:5.2cqw}.poll{margin-top:6.25cqw}.option{padding-block:clamp(2.4cqw,1.8svh,4.2cqw)}.poll h2{margin-bottom:4cqw}.cta{margin-top:5.2cqw}.head{padding-top:7px}.copy b{font-size:4.65cqw}.copy .meta{font-size:3.55cqw}h1{font-size:7.25cqw}.foot{height:74px}.foot button{gap:4px;font-size:13px}:root{--nav:74px}}
+@media(max-height:600px) and (max-width:346px){.option{padding-block:1.1cqw}.head{min-height:40px}.cta{height:41px;margin-top:1.8cqw}.hero{aspect-ratio:896/512}h1{font-size:23px;margin-top:0}.poll{margin-top:2cqw}.poll h2{margin-bottom:1cqw}}
+</style>
+</head>
+<body>
+<div id="app">
+<div class="inner">
+<header class="head">
+<button class="brand" data-to="home"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>رادیو حوالی</button>
+<div class="head-actions"><button class="iconBtn" aria-label="ذخیره‌شده‌ها" data-to="saved" data-icon="save"></button><button class="iconBtn" aria-label="جست‌وجو" data-to="search" data-icon="search"></button></div>
+</header>
+<main id="main"></main>
+</div>
+<footer class="dock"><div id="mini" class="mini" hidden></div>
+<nav class="foot" aria-label="منوی اصلی">
+<button data-to="home" data-icon="home">خانه</button>
+<button data-to="episodes" data-icon="layers">قسمت‌ها</button>
+<button data-to="likes" data-icon="like">محبوب‌ها</button>
+<button data-to="profile" data-icon="user">پروفایل</button>
+</nav></footer>
+<div id="notice" role="status" class="note"></div>
+</div>
+<audio id="sound" preload="metadata"></audio>
+<script>
+'use strict';
+const tracks=['preview-0.mp3','preview-1.mp3','preview-2.mp3'];
+const episodes=[
+ {title:'قطار بی‌برگشت',number:12,minutes:18,votes:295,story:'توی کوپهٔ آخر، کنار پنجره، یه چمدون جا مونده بود. روی برچسبش اسم من رو نوشته بودن. فقط یه مشکل بود؛ من تا اون روز سوار اون قطار نشده بودم.'},
+ {title:'چراغ طبقه سوم',number:26,minutes:24,votes:188,story:'هر شب درست ساعت یازده، چراغ یه پنجره در ساختمون روبه‌رو روشن می‌شد. دیشب، برای اولین بار، کسی از پشت شیشه برام دست تکون داد.'},
+ {title:'آن طرف کوه',number:8,minutes:11,votes:121,story:'پدرم می‌گفت اگه قبل از طلوع راه بیفتی، از گردنه می‌تونی دریا رو ببینی. بعد از سال‌ها برگشتم تا همون راهی رو برم که با هم نیمه‌کاره گذاشتیم.'}
+];
+const paths={
+ home:'<path d="M3 10.1 10.4 4a2.5 2.5 0 0 1 3.2 0L21 10.1v8.4a2.4 2.4 0 0 1-2.4 2.4H15v-6a1.8 1.8 0 0 0-1.8-1.8h-2.4A1.8 1.8 0 0 0 9 14.9v6H5.4A2.4 2.4 0 0 1 3 18.5Z"/>',
+ layers:'<path d="M10.5 3.2a3.5 3.5 0 0 1 3 0L21 7a1 1 0 0 1 0 1.8l-7.5 3.9a3.5 3.5 0 0 1-3 0L3 8.8A1 1 0 0 1 3 7ZM2.5 12.4l8 4.2a3.5 3.5 0 0 0 3 0l8-4.2M2.5 16.8l8 4.2a3.5 3.5 0 0 0 3 0l8-4.2"/>',
+ user:'<circle cx="12" cy="7" r="4.3"/><path d="M3 21v-1.9c0-3.1 3.8-5.3 9-5.3s9 2.2 9 5.3V21"/>',
+ like:'<path d="M20.6 5.2a5.6 5.6 0 0 0-7.9 0l-.7.8-.8-.8a5.6 5.6 0 0 0-7.9 8l8.7 8.3 8.6-8.3a5.6 5.6 0 0 0 0-8Z"/>',
+ save:'<path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.6L5 21Z"/>',
+ search:'<circle cx="10.6" cy="10.6" r="7.9"/><path d="m16.5 16.5 5 5"/>',
+ close:'<path d="m6 6 12 12M18 6 6 18"/>',
+ tri:'<path d="M5 4.2q0-2 2.1-.9l13.1 7.6q1.9 1.1 0 2.2L7.1 20.7Q5 21.8 5 19.8Z"/>',
+ pause:'<rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/>',
+ star:'<path d="M11 2.7q1-2 2 0l2.4 5.1 5.6.7q2 .3.5 1.8l-4.2 4.2 1.1 5.6q.4 2.2-1.5 1.1l-4.9-2.8-5 2.8q-1.9 1-1.5-1.1l1.2-5.6-4.2-4.2Q1 8.8 3 8.5l5.5-.7Z"/>',
+ spark:'<path d="M12 1C13.5 8.5 15.5 10.5 23 12 15.5 13.5 13.5 15.5 12 23 10.5 15.5 8.5 13.5 1 12 8.5 10.5 10.5 8.5 12 1Z"/>',
+ left:'<path d="M20 12H4m7-7-7 7 7 7"/>',back:'<path d="M4 12h16m-7-7 7 7-7 7"/>',
+ small:'<path d="m15 6-6 6 6 6"/>',edit:'<path d="m4 15 12-12a2.5 2.5 0 0 1 3.5 0l1 1a2.5 2.5 0 0 1 0 3.5l-12 12L3 21Zm10-10 5 5"/>',
+ wave:'<path d="M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4"/>',
+ check:'<path d="m4 12 5 5L20 6"/>'
+};
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const icon=name=>'<svg class="'+(name==='spark'?'star':name)+'" viewBox="0 0 24 24" aria-hidden="true">'+paths[name]+'</svg>';
+$$('[data-icon]').forEach(b=>b.insertAdjacentHTML('afterbegin',icon(b.dataset.icon)));
+const digits=x=>String(x).replace(/[0-9]/g,n=>'۰۱۲۳۴۵۶۷۸۹'[n]);
+const clock=x=>digits(Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0'));
+const emptyState={vote:null,like:[],save:[],heard:[],name:''};
+const key='havali-demo-01';
+let data=emptyState;
+try{data=Object.assign({},emptyState,JSON.parse(localStorage.getItem(key)||'{}'))}catch{}
+const valid=i=>[0,1,2].includes(i);
+for(const k of ['save','like','heard'])data[k]=Array.isArray(data[k])?[...new Set(data[k].filter(valid))]:[];
+if(!valid(data.vote))data.vote=null;
+if(typeof data.name!=='string') data.name='';
+function persist(){try{localStorage.setItem(key,JSON.stringify(data))}catch{}}
+let view='home',current=0,selected=data.vote??0,showResults=data.vote!==null,detailFrom='episodes',prev='home',timer,stampTimer;
+const audio=$('#sound'),main=$('#main'),mini=$('#mini'),app=$('#app');
+function notify(message){const box=$('#notice');box.textContent=message;box.classList.add('up');clearTimeout(timer);timer=setTimeout(()=>box.classList.remove('up'),2200)}
+function meta(i){const e=episodes[i];return '<span class="meta">قسمت '+digits(e.number)+'<i></i>'+digits(e.minutes)+' دقیقه</span>'}
+function art(i,play=false){return '<span class="art art-'+i+'" aria-hidden="true">'+(play?icon('tri'):'')+'</span>'}
+function copy(i){return '<span class="copy"><b>'+episodes[i].title+'</b>'+meta(i)+'</span>'}
+function playing(){return !audio.paused&&!audio.ended}
+function playBtn(i){return '<button class="play" data-action="play" aria-label="پخش نمونه" data-i="'+i+'">'+icon('tri')+'</button>'}
+function player(i){
+ const heights=[24,32,49,61,44,68,35,25,48,67,84,66,34,32,50,27,38,47,45,33,33,48,55,62,38,28,47,39,35,55,90,64,43,33,39,57,51,35,30,40,47,38,59,86,73,53,35,31,37,48,68,60,44,45,61,48,32,30,50,69,55,42,38,30,47,52,64,51,35,25];
+ let bars=heights.map((v,k)=>'<i style="height:'+heights[(k+i*12)%heights.length]+'%"></i>').join('');
+ const scene=i===0?'<div class="scene scene-train"><div class="disk"></div></div>':'<div class="scene scene'+i+'">'+art(i)+'</div>'+art(i);
+ return '<section class="hero" aria-label="پخش‌کنندهٔ '+episodes[i].title+'">'+scene+
+ '<span class="badge">'+(i===0?icon('star')+'انتخاب شنونده‌ها':icon('wave')+'پیش‌شنوی')+'</span>'+
+ '<button data-action="detail" data-i="'+i+'" class="titlebox"><strong>'+episodes[i].title+'</strong>'+meta(i)+'</button>'+
+ '<div class="transport">'+playBtn(i)+'<div class="scrub"><div class="wave" aria-hidden="true">'+bars+'</div><input type="range" dir="ltr" id="progress" min="0" max="1000" step="1" value="0" aria-label="موقعیت پخش"><output id="stamp" class="stamp" hidden></output></div></div></section>'
+}
+function poll(){
+ let counts=episodes.map((e,i)=>e.votes+Number(data.vote===i)),total=counts.reduce((a,b)=>a+b),pc=counts.map(n=>Math.round(100*n/total));pc[0]+=100-pc.reduce((a,b)=>a+b);
+ const choices=episodes.map((e,i)=>{
+ const active=(showResults?data.vote:selected)===i;
+ const tag=showResults?'div':'label';
+ return '<'+tag+' class="option'+(active?' active':'')+'">'+art(i)+(showResults?'<span class="copy"><b>'+e.title+'</b><span class="meter"><div style="width:'+pc[i]+'%"></div></span></span><strong class="result">'+digits(pc[i])+'٪</strong>':copy(i)+'<input type="radio" name="vote" value="'+i+'" '+(active?'checked':'')+'>')+'</'+tag+'>'
+ }).join('');
+ return '<section class="poll'+(showResults?' tall':'')+'" id="poll"><h2 id="poll-title">'+icon('spark')+(showResults?'نتیجهٔ رأی‌گیری':'تو کدوم قسمت رو پیشنهاد می‌دی؟')+'</h2><div role="'+(showResults?'group':'radiogroup')+'" aria-labelledby="poll-title">'+choices+'</div>'+
+ (showResults?'<div class="disclaimer"><b>رأی تو به «'+episodes[data.vote].title+'»</b><span>'+digits(total)+' رأی نمونه</span></div>':'')+
+ '<button class="cta" data-action="'+(showResults?'change':'vote')+'">'+(showResults?'تغییر رأی'+icon('edit'):'ثبت رأی و دیدن نتیجه'+icon('left'))+'</button></section>'
+}
+function title(txt,to){return '<div class="subhead"><h1>'+txt+'</h1><button class="iconBtn" aria-label="بازگشت" data-to="'+to+'">'+icon('back')+'</button></div>'}
+function controls(i){return '<div class="tools">'+['like','save'].map((key,j)=>{const on=data[key].includes(i),msg=(on?'حذف از ':'افزودن به ')+(j?'ذخیره‌شده‌ها':'محبوب‌ها');return '<button class="iconBtn '+(on?'is-on':'')+'" data-action="'+key+'" data-i="'+i+'" aria-pressed="'+on+'" aria-label="'+msg+'، '+episodes[i].title+'">'+icon(key)+'</button>'}).join('')+'</div>'}
+function rows(ids,mode){
+ if(!ids.length){let msg=mode==='search'?'قسمتی پیدا نشد':mode==='saved'?'هنوز قسمتی ذخیره نکردی':'هنوز قسمت محبوبی نداری';
+ return '<div class="empty">'+icon(mode==='search'?'search':mode==='saved'?'save':'like')+'<h2>'+msg+'</h2>'+(mode==='search'?'<p class="subtext">اسم یا شمارهٔ قسمت رو امتحان کن.</p>':'<button class="smallbtn" data-to="episodes">دیدن قسمت‌ها'+icon('left')+'</button>')+'</div>'}
+ return ids.map(i=>'<div class="row"><button class="open" data-action="detail" data-i="'+i+'">'+art(i,true)+copy(i)+'</button>'+controls(i)+'</div>').join('')
+}
+function profile(){
+ const link=(key,t,v,to)=>'<button class="lineBtn" data-to="'+to+'">'+icon(key)+'<span>'+t+'</span><small>'+v+'</small>'+icon('small')+'</button>';
+ return title('پروفایل','home')+'<div class="person"><div class="avatar">'+icon('user')+'</div><h2 id="guest"></h2><button data-action="rename" class="smallbtn">'+icon('edit')+'ویرایش نام</button></div>'+
+ link('like','محبوب‌ها',digits(data.like.length),'likes')+link('save','ذخیره‌شده‌ها',digits(data.save.length),'saved')+link('wave','شنیده‌شده‌ها',digits(data.heard.length),'history')+
+ link('check','رأی من',valid(data.vote)?episodes[data.vote].title:'هنوز رأی ندادی','home')+
+ '<p class="about">نسخهٔ نمایشی رادیو حوالی<br>قسمت‌ها و آمار رأی‌گیری نمونه‌اند. نام، رأی و فهرست‌های تو فقط در این مرورگر نگهداری می‌شن.</p>'
+}
+function normalize(q){return digits(q.toLowerCase().replace(/ك/g,'ک').replace(/[يى]/g,'ی')).replace(/[\s\u200c\u064b-\u065f]/g,'')}
+function listView(){
+ const ids=view==='likes'?data.like:view==='saved'?data.save:view==='history'?data.heard:[0,1,2];
+ const names={episodes:'همهٔ قسمت‌ها',likes:'محبوب‌ها',saved:'ذخیره‌شده‌ها',search:'جست‌وجو',history:'شنیده‌شده‌ها'};
+ const search=view==='search'?'<div class="field">'+icon('search')+'<input id="query" type="search" autocomplete="off" aria-label="نام یا شمارهٔ قسمت" placeholder="نام یا شمارهٔ قسمت…"><button class="iconBtn" data-action="clear" aria-label="پاک کردن جست‌وجو" hidden>'+icon('close')+'</button></div>':'';
+ let q=view==='history'&&ids.length===0?'<div class="empty">'+icon('wave')+'<h2>هنوز قسمتی گوش ندادی</h2><button class="smallbtn" data-to="episodes">انتخاب قسمت</button></div>':rows(ids,view);
+ return title(names[view],view==='history'?'profile':view==='search'?prev:'home')+search+'<div id="list">'+q+'</div>'
+}
+let detail=0, query='';
+function render(){
+ let html='';
+ if(view==='home')html='<h1>از کجا شروع کنم؟</h1>'+player(0)+poll();
+ else if(view==='profile')html=profile();
+ else if(view==='detail')html=title('قسمت '+digits(episodes[detail].number),detailFrom)+player(detail)+'<section class="detail"><div class="line"><span class="tag">'+icon('wave')+'بخش کوتاهی از موسیقی قسمت</span>'+controls(detail)+'</div><p>'+episodes[detail].story+'</p><button class="cta" data-action="next">قسمت بعدی'+icon('left')+'</button></section>';
+ else html=listView();
+ main.innerHTML='<div class="page">'+html+'</div>';
+ if($('#guest'))$('#guest').textContent=data.name||'شنوندهٔ مهمان';
+ if($('#query')){$('#query').value=query;searchList()}
+ $$('.head-actions button,.foot button').forEach(b=>{const on=b.dataset.to===(view==='detail'?'episodes':view==='history'?'profile':view);b.classList.toggle('here',on);b.classList.toggle('is-on',on&&view==='saved');if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ sync();progress();
+}
+function go(next,idx){
+ if(next==='search'&&view!=='search'){prev=view==='detail'?'episodes':view;query=''}
+ if(next==='detail'){if(view!=='detail')detailFrom=view;detail=idx}
+ view=next;render();window.scrollTo(0,0);
+ if(view==='search')$('#query').focus({preventScroll:true})
+}
+function searchList(){
+ if(!$('#query'))return;
+ query=$('#query').value;const q=normalize(query);
+ const ids=[0,1,2].filter(i=>normalize(episodes[i].title+' قسمت '+episodes[i].number).includes(q));
+ $('#list').innerHTML=rows(ids,'search');$('[data-action=clear]').hidden=!query
+}
+function sync(){
+ const inPage=main.querySelector('[data-action=play][data-i="'+current+'"]');
+ const show=!inPage&&!!audio.getAttribute('src')&&(audio.currentTime>0||playing())&&!audio.ended;
+ mini.hidden=!show;app.classList.toggle('withmini',show);
+ if(show&&mini.dataset.item!==String(current)){mini.innerHTML='<button data-action="detail" data-i="'+current+'" class="jump">'+art(current)+episodes[current].title+'</button><small id="miniClock" dir="ltr"></small>'+playBtn(current);mini.dataset.item=current}
+ $$('[data-action=play]').forEach(b=>{const on=Number(b.dataset.i)===current&&playing();b.innerHTML=icon(on?'pause':'tri');b.setAttribute('aria-label',on?'مکث':'پخش نمونه');b.setAttribute('aria-pressed',String(on))});
+ progress()
+}
+function progress(){
+ const scrub=$('#progress');let at=audio.currentTime||0;
+ if($('#miniClock'))$('#miniClock').textContent=clock(at);
+ if(!scrub)return;
+ const idx=Number(main.querySelector('.play').dataset.i);
+ let t=idx===current?at:0,ratio=Number.isFinite(audio.duration)&&audio.duration?t/audio.duration:0;
+ if(idx===current&&audio.ended)ratio=0;
+ scrub.value=Math.round(ratio*1000);scrub.setAttribute('aria-valuetext',clock(t));
+ let all=$$('.wave i');all.forEach((v,i)=>v.classList.toggle('past',i<((!audio.getAttribute("src")||idx!==current)?6:Math.round(ratio*all.length))));
+ if($('#stamp'))$('#stamp').textContent=clock(t)+' / '+clock((idx===current&&audio.duration)||[12,13,13][idx]);
+}
+function loadTrack(i){
+ if(i===current&&audio.getAttribute('src'))return;
+ audio.pause();current=i;audio.src=tracks[i];audio.load()
+}
+function start(i){
+ loadTrack(i);if(audio.ended)audio.currentTime=0;
+ audio.play().then(()=>{data.heard=[i,...data.heard.filter(n=>n!==i)];persist();sync()}).catch(e=>{if(e.name!=='AbortError')notify('مرورگر اجازهٔ پخش نداد. دوباره امتحان کن.')})
+}
+function play(i){if(i===current&&playing())audio.pause();else start(i)}
+function setThumb(slider){
+ const i=Number(main.querySelector('.play').dataset.i),v=+slider.value/1000;
+ loadTrack(i);
+ const seek=()=>{if(current!==i)return;audio.currentTime=Math.max(0,Math.min(audio.duration-.03,v*audio.duration));sync()};
+ if(Number.isFinite(audio.duration))seek();else audio.addEventListener('loadedmetadata',seek,{once:true});
+ $('#stamp').hidden=false;clearTimeout(stampTimer);stampTimer=setTimeout(()=>{if($('#stamp'))$('#stamp').hidden=true},1300)
+}
+audio.addEventListener('timeupdate',progress);
+for(const event of ['pause','play','ended','loadedmetadata','seeked'])audio.addEventListener(event,sync);
+function toggle(k,i,b){
+ const had=data[k].includes(i);data[k]=had?data[k].filter(j=>j!==i):[i,...data[k]];persist();
+ if((view==='saved'&&k==='save')||(view==='likes'&&k==='like'))render();else{let wrap=b.closest('.tools');wrap.outerHTML=controls(i)}
+ notify((k==='like'?(had?'از محبوب‌ها حذف شد':'به محبوب‌ها اضافه شد'):(had?'از ذخیره‌شده‌ها حذف شد':'قسمت ذخیره شد')))
+}
+function rePoll(){
+ $('#poll').outerHTML=poll();let b=$('#poll .cta');b.focus({preventScroll:true});
+ if(b.getBoundingClientRect().bottom>$('.dock').getBoundingClientRect().top)window.scrollBy(0,b.getBoundingClientRect().bottom-$('.dock').getBoundingClientRect().top+12)
+}
+main.addEventListener('change',ev=>{if(ev.target.name==='vote'){selected=Number(ev.target.value);$$('.option').forEach((el,i)=>el.classList.toggle('active',i===selected))}});
+main.addEventListener('input',ev=>{if(ev.target.id==='progress')setThumb(ev.target);if(ev.target.id==='query')searchList()});
+main.addEventListener('submit',ev=>{ev.preventDefault();if(ev.target.id==='nameForm'){data.name=$('#username').value.trim().slice(0,32);persist();render();notify('نام ذخیره شد')}});
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b)return;
+ const {to,action}=b.dataset,i=Number(b.dataset.i);
+ if(to){if(to==='home'&&view==='profile')showResults=valid(data.vote);go(to);return}
+ switch(action){
+ case 'play':play(i);break;
+ case 'detail':if(view==='detail'&&detail===i)play(i);else go('detail',i);break;
+ case 'next':go('detail',(detail+1)%episodes.length);start(detail);break;
+ case 'like':case 'save':toggle(action,i,b);break;
+ case 'vote':data.vote=selected;persist();showResults=true;rePoll();break;
+ case 'change':showResults=false;rePoll();break;
+ case 'clear':$('#query').value='';searchList();$('#query').focus();break;
+ case 'rename':$('.person').innerHTML='<form id="nameForm"><div class="field"><input id="username" maxlength="32" aria-label="نام نمایشی" placeholder="نام نمایشی"></div><button class="smallbtn" type="submit">ذخیرهٔ نام</button> <button class="smallbtn" type="button" data-to="profile">لغو</button></form>';$('#username').value=data.name;$('#username').focus();break
+ }
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&view!=='home')go(view==='detail'?detailFrom:'home')});
+render();
+</script>
+<!-- Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+</body></html>
